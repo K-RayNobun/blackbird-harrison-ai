@@ -1,5 +1,8 @@
 import { render, screen } from '@testing-library/react';
 import LoginForm from '.';
+import React from "react";
+
+const emailValidator = require('email-validator')
 
 test('renders sign in page', () => {
   render(<LoginForm />);
@@ -7,4 +10,3 @@ test('renders sign in page', () => {
   expect(signInText).toBeInTheDocument();
 });
 
-// Add more unit test here
